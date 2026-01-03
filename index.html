@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyHigh | Premium Travel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="glass-wrapper">
+        <div class="main-core">
+            <section class="booking-portal">
+                <header class="portal-head">
+                    <h1 class="brand-title">SkyHigh Journey</h1>
+                    <p class="brand-subtext">Reserve your next destination in seconds</p>
+                </header>
+
+                <form id="ticket-generator-form" class="layout-stack">
+                    <div class="field-row">
+                        <div class="field-box">
+                            <label>Full Name</label>
+                            <input type="text" id="custName" placeholder="e.g. Rahul Sharma" required>
+                        </div>
+                        <div class="field-box">
+                            <label>Seat Preference</label>
+                            <input type="text" id="seatID" placeholder="14B" required>
+                        </div>
+                    </div>
+
+                    <div class="field-box">
+                        <label>Departure Date</label>
+                        <input type="date" id="journeyDate" required>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field-box">
+                            <label>From</label>
+                            <input type="text" id="locStart" placeholder="Origin" required>
+                        </div>
+                        <div class="field-box">
+                            <label>To</label>
+                            <input type="text" id="locEnd" placeholder="Destination" required>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="cta-trigger">Confirm My Trip</button>
+                </form>
+
+                <div class="utility-bar">
+                    <button id="viewLogsBtn" class="ghost-btn">Toggle Travel Logs</button>
+                </div>
+            </section>
+
+            <section id="logDisplay" class="log-overlay hidden">
+                <div class="log-header">
+                    <h3>Recent Expeditions</h3>
+                </div>
+                <div class="scroll-table">
+                    <table class="luxury-table">
+                        <thead>
+                            <tr>
+                                <th>#ID</th>
+                                <th>Traveler</th>
+                                <th>Seat</th>
+                                <th>Date</th>
+                                <th>Route</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="logEntryBody">
+                            </tbody>
+                    </table>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
